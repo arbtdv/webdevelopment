@@ -515,12 +515,16 @@ h2 {
 
 /* Responsive homepage background */
 .hero {
-    background-image: url("pasta.png");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.35),
+        rgba(0, 0, 0, 0.35)
+    ), url("media/pasta.png") center / cover no-repeat !important;
     min-height: 80vh;
 }
 
-/* Mobile homepage background */
-@media screen and (max-width: 768
+@media screen and (max-width: 768px) {
+    .hero {
+        min-height: 60vh;
+        background-position: center;
+    }
+}
